@@ -46,6 +46,8 @@ This is the live, **visual** version. Open it to see everything below in context
 
 **New sections:** Content & UX Writing (voice examples + emoji rules), Data Visualization (Insights charts), Logo & app icon, Safe areas & responsive behaviour, and Rules for DIY.
 
+**Community module (section 13):** documents only the *deltas* from the base system for the calm, pseudonymous peer-support space — no public counts, frosted-glass surfaces, near-absent pink, the witness reaction set (`+1 me too`) with a heart-+ control, channel tints, content-aware safety states ("shines → quiets"), Calm Mode, the Garden (pressed-herbarium reward + bell-jar cloche + a single sanctioned botanical-ink palette), the glass recipe, and Community voice.
+
 **Foundations:** the copy-paste token reference is fully synced, a new `--overlay` scrim token was added, and the real Appa logo is now used throughout.
 
 ---
