@@ -397,6 +397,9 @@ body {
   width: 68px; height: 52px;
   background: var(--surface); border: 1px solid var(--border);
 }
+.r-cell { display: flex; align-items: center; justify-content: flex-end; gap: 14px; }
+.r-px { font-family: var(--font-mono); font-size: 10px; color: var(--text-muted); text-align: right; }
+.r-swatch { width: 46px; height: 30px; flex-shrink: 0; background: var(--surface); border: 1.5px solid var(--primary); }
 
 /* ============================================================
    BORDER DEMOS
@@ -1196,21 +1199,21 @@ body {
 
   <div class="ds-section">
     <div class="ds-section-title">Corner radius · round ≫ square</div>
-    <div class="ds-note">Two things live here: the <strong>scale</strong> (the allowed roundness values, from 4px up to a full pill and a circle) and the <strong>assignments</strong> (which element uses which). Read the table first · it maps every element to its corner. Appa leans playful: default to higher radius; only reduce for data-dense tables or nested inner elements. <strong>Radius never changes on hover</strong> · only colour and border weight shift.</div>
+    <div class="ds-note">Read the table left to right: <strong>element → its pixel value → a preview box showing the actual corner shape</strong>. The little box on the right is the real curvature, so you never have to picture it from the number. Appa leans playful: default to higher radius; only reduce for data-dense tables or nested inner elements. <strong>Radius never changes on hover</strong> · only colour and border weight shift.</div>
     <div style="background:var(--surface);border-radius:var(--r-lg);border:var(--bd-subtle);overflow:hidden;">
       <div style="padding:var(--sp-4) var(--sp-5);border-bottom:var(--bd-subtle);font-size:13px;font-weight:700;color:var(--text);">Radius by element / function</div>
-      <div class="settings-row"><span>Settings list rows</span><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);">0px · full-width, no card</span></div>
-      <div class="settings-row"><span>Inner tags (nested)</span><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);">4px</span></div>
-      <div class="settings-row"><span>Badge, chip</span><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);">8px</span></div>
-      <div class="settings-row"><span>Input, search</span><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);">12px</span></div>
-      <div class="settings-row"><span>Standard card (feed, check-in)</span><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);">16px</span></div>
-      <div class="settings-row"><span>Photo / media card</span><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);">16px top · 12px bottom</span></div>
-      <div class="settings-row"><span>Chat bubble (sent)</span><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);">16 16 4 16</span></div>
-      <div class="settings-row"><span>Chat bubble (received)</span><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);">16 16 16 4</span></div>
-      <div class="settings-row"><span>Breathe banner</span><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);">20px</span></div>
-      <div class="settings-row"><span>Breathe prompt (circular)</span><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);">circle · 50% (1:1)</span></div>
-      <div class="settings-row"><span>Bottom sheet / modal</span><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);">24px top only</span></div>
-      <div class="settings-row" style="border-bottom:none;"><span>CTA button · Tag · Nav pill</span><span style="font-family:var(--font-mono);font-size:10px;color:var(--text-muted);">999px pill</span></div>
+      <div class="settings-row"><span>Settings list rows</span><span class="r-cell"><span class="r-px">0px · full-width, no card</span><span class="r-swatch" style="border-radius:0;"></span></span></div>
+      <div class="settings-row"><span>Inner tags (nested)</span><span class="r-cell"><span class="r-px">4px</span><span class="r-swatch" style="border-radius:4px;"></span></span></div>
+      <div class="settings-row"><span>Badge, chip</span><span class="r-cell"><span class="r-px">8px</span><span class="r-swatch" style="border-radius:8px;"></span></span></div>
+      <div class="settings-row"><span>Input, search</span><span class="r-cell"><span class="r-px">12px</span><span class="r-swatch" style="border-radius:12px;"></span></span></div>
+      <div class="settings-row"><span>Standard card (feed, check-in)</span><span class="r-cell"><span class="r-px">16px</span><span class="r-swatch" style="border-radius:16px;"></span></span></div>
+      <div class="settings-row"><span>Photo / media card</span><span class="r-cell"><span class="r-px">16px top · 12px bottom</span><span class="r-swatch" style="border-radius:16px 16px 12px 12px;"></span></span></div>
+      <div class="settings-row"><span>Chat bubble (sent)</span><span class="r-cell"><span class="r-px">16 16 4 16</span><span class="r-swatch" style="border-radius:16px 16px 4px 16px;"></span></span></div>
+      <div class="settings-row"><span>Chat bubble (received)</span><span class="r-cell"><span class="r-px">16 16 16 4</span><span class="r-swatch" style="border-radius:16px 16px 16px 4px;"></span></span></div>
+      <div class="settings-row"><span>Breathe banner</span><span class="r-cell"><span class="r-px">20px</span><span class="r-swatch" style="border-radius:20px;"></span></span></div>
+      <div class="settings-row"><span>Breathe prompt (circular)</span><span class="r-cell"><span class="r-px">circle · 50% (1:1)</span><span class="r-swatch" style="width:30px;border-radius:50%;"></span></span></div>
+      <div class="settings-row"><span>Bottom sheet / modal</span><span class="r-cell"><span class="r-px">24px top only</span><span class="r-swatch" style="border-radius:24px 24px 0 0;"></span></span></div>
+      <div class="settings-row" style="border-bottom:none;"><span>CTA button · Tag · Nav pill</span><span class="r-cell"><span class="r-px">999px pill</span><span class="r-swatch" style="width:62px;border-radius:999px;"></span></span></div>
     </div>
     <div class="ds-label" style="text-align:left;margin:var(--sp-6) 0 var(--sp-3);">The scale · allowed values</div>
     <div class="radius-row">
