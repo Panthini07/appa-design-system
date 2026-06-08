@@ -2003,11 +2003,39 @@ body {
     <tbody>
       <tr><td style="color:var(--text-muted);">Count badge = pink · unread / notifications</td><td><strong style="color:var(--text);">No public counts at all.</strong> The only number on screen is <span class="code">N replies</span> on a thread card · the entry affordance into a conversation.</td></tr>
       <tr><td style="color:var(--text-muted);">White tiles · colour on border · never fill</td><td><strong style="color:var(--text);">Adds a frosted-glass surface.</strong> Translucent white + blur for feed cards, the Hub garden teaser and the garden. Still no solid colour fills.</td></tr>
-      <tr><td style="color:var(--text-muted);">Accent pink · one CTA per view</td><td><strong style="color:var(--text);">Pink is near-absent.</strong> Section accents (e.g. "This week") moved to teal; the only warm colour is coral, reserved for "Get help".</td></tr>
+      <tr><td style="color:var(--text-muted);">Accent pink · one CTA per view</td><td><strong style="color:var(--text);">Pink is rare and softened — not absent.</strong> Teal still carries every CTA and section accent; coral (from <span class="code">--warning</span>) is reserved for "Get help". Pink survives in exactly <strong>two</strong> small, non-action touches: the <strong>"new activity" marker</strong> on Hub channel cards, and the <strong>DIY / Buddy Chat redirect chips</strong> on the composer's discard sheet. Pink is never a fill on a primary action.</td></tr>
       <tr><td style="color:var(--text-muted);">Never arrows on buttons</td><td><strong style="color:var(--text);">Holds for buttons.</strong> A trailing <span class="code">→</span> is allowed on inline text wayfinding links only (Explore → · Resume →).</td></tr>
       <tr><td style="color:var(--text-muted);">Never horizontal lines anywhere</td><td><strong style="color:var(--text);">Holds for the page.</strong> A single hairline is allowed <em>inside</em> a post card, to separate the reaction footer from the body.</td></tr>
     </tbody>
   </table>
+</div>
+
+<div class="ds-section">
+  <div class="ds-section-title">Pink in Community · two sanctioned touches</div>
+  <div class="ds-note">Community keeps pink almost entirely out — but two quiet, non-action moments use it on purpose. Both are gentle by design and never compete with teal.</div>
+  <div class="ds-row" style="gap:var(--sp-5);align-items:flex-start;flex-wrap:wrap;margin-bottom:var(--sp-5);">
+    <div style="flex:1;min-width:240px;display:flex;gap:12px;align-items:flex-start;">
+      <div style="position:relative;width:64px;height:54px;flex-shrink:0;border-radius:var(--r-md);background:var(--surface);border:var(--bd-default);overflow:hidden;">
+        <div style="position:absolute;left:0;top:0;bottom:0;width:2.5px;background:#FF4D97;"></div>
+        <div style="position:absolute;right:9px;top:9px;width:7px;height:7px;border-radius:50%;background:#FF4D97;"></div>
+      </div>
+      <div style="font-size:13px;color:var(--text-muted);line-height:1.7;"><strong style="color:var(--text);">"New activity" marker · Hub channel cards</strong> — a 2.5px left-edge bar + a 7px dot, both at full accent <span class="code">#FF4D97</span>. Signals a pinned channel has something new. (This is the one place the base "unread = pink" convention is kept.)</div>
+    </div>
+    <div style="flex:1;min-width:240px;display:flex;gap:12px;align-items:flex-start;">
+      <div style="flex-shrink:0;display:flex;flex-direction:column;gap:6px;align-items:flex-start;">
+        <span style="display:inline-flex;align-items:center;gap:5px;padding:6px 12px;border-radius:var(--r-pill);background:transparent;border:1px solid rgba(255,143,194,0.4);color:#FF4D97;font-size:12px;font-weight:500;">✦ DIY</span>
+        <span style="display:inline-flex;align-items:center;gap:5px;padding:6px 12px;border-radius:var(--r-pill);background:#FF8FC2;border:1px solid #FF8FC2;color:#fff;font-size:12px;font-weight:500;">✦ Buddy Chat</span>
+      </div>
+      <div style="font-size:13px;color:var(--text-muted);line-height:1.7;"><strong style="color:var(--text);">DIY / Buddy Chat redirect chips · discard sheet</strong> — the two chips under <em>"Rather not post? Try it gently"</em> when a member backs out of composing. Pill chips, gentle at rest: text + icon <span class="code">#FF4D97</span> (mid pink, the readable one · <em>not</em> the dark <span class="code">#E0357F</span>); border at rest <span class="code">#FF8FC2</span> at ~40% (soft hairline); hover fill <span class="code">#FFE3EF</span> (accent-tint); pressed fill + border <span class="code">#FF8FC2</span>, text/icon white. A quiet <em>offer</em> to step sideways, never a CTA — so they stay outline-only until touched.</div>
+    </div>
+  </div>
+  <div style="background:var(--primary-tint);border-radius:var(--r-lg);padding:var(--sp-5);margin-bottom:var(--sp-5);font-size:12.5px;color:var(--text-muted);line-height:1.7;">
+    Community-scoped token (derived from the signature gradient · not added to the global <span class="code">:root</span> block): <span class="code">--accent-soft: #FF8FC2</span> — the lighter pink already in the signature gradient (<span class="code">…#FFE3EF → #FF8FC2 → #FF4D97</span>). Used for the soft chip outline and its pressed fill.
+  </div>
+  <div class="swatch-grid">
+    <div class="swatch"><div class="swatch-color" style="background:#FF4D97;"></div><div class="swatch-info"><span class="swatch-name">accent</span><span class="swatch-hex">#FF4D97</span><span class="swatch-use">new-activity + chip text/icon</span></div></div>
+    <div class="swatch"><div class="swatch-color" style="background:#FF8FC2;"></div><div class="swatch-info"><span class="swatch-name">accent-soft</span><span class="swatch-hex">#FF8FC2</span><span class="swatch-use">chip outline + press</span></div></div>
+  </div>
 </div>
 
 <div class="ds-section">
