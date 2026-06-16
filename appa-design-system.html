@@ -43,6 +43,20 @@
   --error:          #FF5A5F;
   --info:           #8B93F2;
 
+  /* --- ON-COLOR · text that sits ON each fill (WCAG AA, measured) --- */
+  --on-primary:        #16181C;  /* 9.4:1  */
+  --on-primary-bright: #16181C;  /* 11.7:1 */
+  --on-primary-strong: #16181C;  /* 7.6:1  */
+  --on-primary-tint:   #16181C;  /* 16:1   */
+  --on-accent:         #16181C;  /* 5.7:1 · white is 3.1, large/bold only */
+  --on-accent-muted:   #3A0A1E;  /* 5.4:1 · secondary labels on a pink fill */
+  --on-accent-text:    #FFFFFF;  /* 4.2:1 · large/bold only (deep rose as fill) */
+  --on-accent-tint:    #16181C;  /* 14.8:1 */
+  --on-success:        #16181C;  /* 9.2:1  */
+  --on-warning:        #16181C;  /* 7.6:1  */
+  --on-error:          #16181C;  /* 5.8:1  */
+  --on-info:           #16181C;  /* 6.4:1  */
+
   /* --- GRADIENT --- */
   --gradient: linear-gradient(90deg, #11D2CB 0%, #8FE9E2 30%, #FFE3EF 65%, #FF8FC2 85%, #FF4D97 100%);
 
@@ -113,6 +127,20 @@
   --warning: #FFA552;
   --error:   #FF7A7E;
   --info:    #A6AEFF;
+
+  /* --- ON-COLOR · text that sits ON each fill (WCAG AA, measured) --- */
+  --on-primary:        #16181C;  /* 5.7:1 · white fails at 2.8, do not use */
+  --on-primary-bright: #16181C;  /* 8.6:1 */
+  --on-primary-strong: #EAF6F8;  /* 8.1:1 */
+  --on-primary-tint:   #EAF6F8;  /* 12.7:1 */
+  --on-accent:         #FFFFFF;  /* 6.4:1 · the Power-Up card fix */
+  --on-accent-muted:   #FBE0EE;  /* 5.1:1 · soft-pink secondary labels on magenta */
+  --on-accent-text:    #16181C;  /* 5.9:1 */
+  --on-accent-tint:    #EAF6F8;  /* 10.7:1 */
+  --on-success:        #16181C;  /* 10.5:1 */
+  --on-warning:        #16181C;  /* 9.1:1 */
+  --on-error:          #16181C;  /* 7.1:1 */
+  --on-info:           #16181C;  /* 8.6:1 */
 
   --gradient: linear-gradient(90deg, #0B9FBD 0%, #3FC4DC 30%, #6C0E42 65%, #B31B6F 85%, #B31B6F 100%);
 
@@ -668,6 +696,11 @@ body {
   <div class="section-divider" id="colors"><h2>1 · Colors</h2><div class="divider-line"></div></div>
 
   <div class="ds-section">
+    <div class="ds-section-title">On-color · text that goes on each fill</div>
+    <div class="ds-note">Every swatch below shows the text colour that sits on it, with its measured WCAG contrast. The rule follows the fill's own lightness, not the theme: light/bright fills take dark ink (#16181C); deep fills take off-white (#EAF6F8 / #FFFFFF). Use the matching <code>--on-*</code> token (see section 11). Light mode → dark ink on every fill. Dark mode → dark ink still wins on the bright cyans, greens, orange and coral · off-white only on the deep magenta, deep teal and dark tints. White-on-pink is large/bold only (it fails AA for body text).</div>
+  </div>
+
+  <div class="ds-section">
     <div class="ds-section-title">Signature gradient</div>
     <div class="swatch-gradient"></div>
     <div class="ds-note">The luminous bridge between teal and pink. Used for the app logo, hero moments, loading indicators, and celebratory states · never as a background.</div>
@@ -678,7 +711,7 @@ body {
     <div class="ds-note">Primary color of action. Teal carries the most UI surface area · buttons, nav, brand, selected states. Hierarchy: primary → primary-bright → primary-strong → primary-tint. Reserve full-saturation --primary (#11D2CB) for actions and CTAs; use --primary-tint or lighter shades for ambient, high-frequency, and background elements so the UI stays calm.</div>
     <div class="swatch-grid">
       <div class="swatch">
-        <div class="swatch-color" style="background:#11D2CB;"></div>
+        <div class="swatch-color" style="background:#11D2CB; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 9.4:1</span></div>
         <div class="swatch-info">
           <span class="swatch-name">primary ★</span>
           <span class="swatch-hex">#11D2CB</span>
@@ -686,7 +719,7 @@ body {
         </div>
       </div>
       <div class="swatch">
-        <div class="swatch-color" style="background:#5FE6DF;"></div>
+        <div class="swatch-color" style="background:#5FE6DF; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 12:1</span></div>
         <div class="swatch-info">
           <span class="swatch-name">primary-bright</span>
           <span class="swatch-hex">#5FE6DF</span>
@@ -694,7 +727,7 @@ body {
         </div>
       </div>
       <div class="swatch">
-        <div class="swatch-color" style="background:#07BDB5;"></div>
+        <div class="swatch-color" style="background:#07BDB5; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 7.6:1</span></div>
         <div class="swatch-info">
           <span class="swatch-name">primary-strong</span>
           <span class="swatch-hex">#07BDB5</span>
@@ -702,7 +735,7 @@ body {
         </div>
       </div>
       <div class="swatch">
-        <div class="swatch-color" style="background:#DDF9F7;"></div>
+        <div class="swatch-color" style="background:#DDF9F7; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 16:1</span></div>
         <div class="swatch-info">
           <span class="swatch-name">primary-tint</span>
           <span class="swatch-hex">#DDF9F7</span>
@@ -717,7 +750,7 @@ body {
     <div class="ds-note">Accent pink is used sparingly · ONE key CTA per view maximum. Pink punctuates; teal carries. Never use both as fills on the same screen.</div>
     <div class="swatch-grid">
       <div class="swatch">
-        <div class="swatch-color" style="background:#FF4D97;"></div>
+        <div class="swatch-color" style="background:#FF4D97; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · lg · 5.7:1</span></div>
         <div class="swatch-info">
           <span class="swatch-name">accent ★</span>
           <span class="swatch-hex">#FF4D97</span>
@@ -725,7 +758,7 @@ body {
         </div>
       </div>
       <div class="swatch">
-        <div class="swatch-color" style="background:#E0357F;"></div>
+        <div class="swatch-color" style="background:#E0357F; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#FFFFFF;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#FFFFFF;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">white · lg · 4.2:1</span></div>
         <div class="swatch-info">
           <span class="swatch-name">accent-text</span>
           <span class="swatch-hex">#E0357F</span>
@@ -733,7 +766,7 @@ body {
         </div>
       </div>
       <div class="swatch">
-        <div class="swatch-color" style="background:#FFE3EF;"></div>
+        <div class="swatch-color" style="background:#FFE3EF; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 15:1</span></div>
         <div class="swatch-info">
           <span class="swatch-name">accent-tint</span>
           <span class="swatch-hex">#FFE3EF</span>
@@ -748,7 +781,7 @@ body {
     <div class="ds-note">Cool luminous whites · not warm/creamy. The blue-white base gives the UI a clean, slightly clinical-but-friendly feel. Surface hierarchy: bg (recessed) → surface (cards) → surface-raised (dialogs).</div>
     <div class="swatch-grid">
       <div class="swatch">
-        <div class="swatch-color" style="background:#F6F9FF; border-bottom:0.5px solid #E6EAF2;"></div>
+        <div class="swatch-color" style="background:#F6F9FF; border-bottom:0.5px solid #E6EAF2; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 17:1</span></div>
         <div class="swatch-info">
           <span class="swatch-name">bg</span>
           <span class="swatch-hex">#F6F9FF</span>
@@ -756,7 +789,7 @@ body {
         </div>
       </div>
       <div class="swatch">
-        <div class="swatch-color" style="background:#FCFDFF; border-bottom:0.5px solid #E6EAF2;"></div>
+        <div class="swatch-color" style="background:#FCFDFF; border-bottom:0.5px solid #E6EAF2; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 17:1</span></div>
         <div class="swatch-info">
           <span class="swatch-name">surface</span>
           <span class="swatch-hex">#FCFDFF</span>
@@ -764,7 +797,7 @@ body {
         </div>
       </div>
       <div class="swatch">
-        <div class="swatch-color" style="background:#FFFFFF; border-bottom:0.5px solid #E6EAF2;"></div>
+        <div class="swatch-color" style="background:#FFFFFF; border-bottom:0.5px solid #E6EAF2; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 18:1</span></div>
         <div class="swatch-info">
           <span class="swatch-name">surface-raised</span>
           <span class="swatch-hex">#FFFFFF</span>
@@ -772,7 +805,7 @@ body {
         </div>
       </div>
       <div class="swatch">
-        <div class="swatch-color" style="background:#E6EAF2;"></div>
+        <div class="swatch-color" style="background:#E6EAF2; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 15:1</span></div>
         <div class="swatch-info">
           <span class="swatch-name">border</span>
           <span class="swatch-hex">#E6EAF2</span>
@@ -786,7 +819,7 @@ body {
     <div class="ds-section-title">Text · 2 tokens</div>
     <div class="swatch-grid" style="max-width:360px;">
       <div class="swatch">
-        <div class="swatch-color" style="background:#16181C;"></div>
+        <div class="swatch-color" style="background:#16181C; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#EAF6F8;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#EAF6F8;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">off-white · 16:1</span></div>
         <div class="swatch-info">
           <span class="swatch-name">text</span>
           <span class="swatch-hex">#16181C</span>
@@ -794,7 +827,7 @@ body {
         </div>
       </div>
       <div class="swatch">
-        <div class="swatch-color" style="background:#5C6470;"></div>
+        <div class="swatch-color" style="background:#5C6470; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#EAF6F8;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#EAF6F8;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">off-white · 5.4:1</span></div>
         <div class="swatch-info">
           <span class="swatch-name">text-muted</span>
           <span class="swatch-hex">#5C6470</span>
@@ -846,7 +879,7 @@ body {
         <div style="font-size:12px; color:#8FA9B2; margin-bottom:12px; line-height:1.6;">The hero · buttons, nav, brand. Cyan carries the most UI surface area in dark mode.</div>
         <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(140px,1fr)); gap:8px;">
           <div style="border-radius:10px; overflow:hidden; border:1px solid #1E3640;">
-            <div style="height:60px; background:#0B9FBD;"></div>
+            <div style="height:60px; background:#0B9FBD;  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 5.7:1</span></div>
             <div style="padding:8px 10px; background:#0A1419;">
               <span style="font-size:11px; font-weight:500; color:#EAF6F8; display:block;">primary ★</span>
               <span style="font-size:10px; color:#3FC4DC; font-family:monospace; display:block;">#0B9FBD</span>
@@ -854,7 +887,7 @@ body {
             </div>
           </div>
           <div style="border-radius:10px; overflow:hidden; border:1px solid #1E3640;">
-            <div style="height:60px; background:#3FC4DC;"></div>
+            <div style="height:60px; background:#3FC4DC;  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 8.6:1</span></div>
             <div style="padding:8px 10px; background:#0A1419;">
               <span style="font-size:11px; font-weight:500; color:#EAF6F8; display:block;">primary-bright</span>
               <span style="font-size:10px; color:#3FC4DC; font-family:monospace; display:block;">#3FC4DC</span>
@@ -862,7 +895,7 @@ body {
             </div>
           </div>
           <div style="border-radius:10px; overflow:hidden; border:1px solid #1E3640;">
-            <div style="height:60px; background:#025067;"></div>
+            <div style="height:60px; background:#025067;  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#EAF6F8;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#EAF6F8;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">off-white · 8.1:1</span></div>
             <div style="padding:8px 10px; background:#0A1419;">
               <span style="font-size:11px; font-weight:500; color:#EAF6F8; display:block;">primary-strong</span>
               <span style="font-size:10px; color:#3FC4DC; font-family:monospace; display:block;">#025067</span>
@@ -870,7 +903,7 @@ body {
             </div>
           </div>
           <div style="border-radius:10px; overflow:hidden; border:1px solid #1E3640;">
-            <div style="height:60px; background:#06303C;"></div>
+            <div style="height:60px; background:#06303C;  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#EAF6F8;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#EAF6F8;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">off-white · 13:1</span></div>
             <div style="padding:8px 10px; background:#0A1419;">
               <span style="font-size:11px; font-weight:500; color:#EAF6F8; display:block;">primary-tint</span>
               <span style="font-size:10px; color:#3FC4DC; font-family:monospace; display:block;">#06303C</span>
@@ -886,7 +919,7 @@ body {
         <div style="font-size:12px; color:#8FA9B2; margin-bottom:12px; line-height:1.6;">Fill · highlights, key CTA. One per view max.</div>
         <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(140px,1fr)); gap:8px;">
           <div style="border-radius:10px; overflow:hidden; border:1px solid #1E3640;">
-            <div style="height:60px; background:#B31B6F;"></div>
+            <div style="height:60px; background:#B31B6F;  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#FFFFFF;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#FFFFFF;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">white · 6.4:1</span></div>
             <div style="padding:8px 10px; background:#0A1419;">
               <span style="font-size:11px; font-weight:500; color:#EAF6F8; display:block;">accent ★</span>
               <span style="font-size:10px; color:#F060A6; font-family:monospace; display:block;">#B31B6F</span>
@@ -894,7 +927,7 @@ body {
             </div>
           </div>
           <div style="border-radius:10px; overflow:hidden; border:1px solid #1E3640;">
-            <div style="height:60px; background:#F060A6;"></div>
+            <div style="height:60px; background:#F060A6;  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 5.9:1</span></div>
             <div style="padding:8px 10px; background:#0A1419;">
               <span style="font-size:11px; font-weight:500; color:#EAF6F8; display:block;">accent-text</span>
               <span style="font-size:10px; color:#F060A6; font-family:monospace; display:block;">#F060A6</span>
@@ -902,7 +935,7 @@ body {
             </div>
           </div>
           <div style="border-radius:10px; overflow:hidden; border:1px solid #1E3640;">
-            <div style="height:60px; background:#6C0E42;"></div>
+            <div style="height:60px; background:#6C0E42;  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#EAF6F8;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#EAF6F8;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">off-white · 11:1</span></div>
             <div style="padding:8px 10px; background:#0A1419;">
               <span style="font-size:11px; font-weight:500; color:#EAF6F8; display:block;">accent-tint</span>
               <span style="font-size:10px; color:#F060A6; font-family:monospace; display:block;">#6C0E42</span>
@@ -918,7 +951,7 @@ body {
         <div style="font-size:12px; color:#8FA9B2; margin-bottom:12px; line-height:1.6;">Pure black base. Surface hierarchy: bg (recessed) → surface (cards) → surface-raised (dialogs).</div>
         <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(140px,1fr)); gap:8px;">
           <div style="border-radius:10px; overflow:hidden; border:1px solid #1E3640;">
-            <div style="height:60px; background:#000000; border-bottom:1px solid #1E3640;"></div>
+            <div style="height:60px; background:#000000; border-bottom:1px solid #1E3640; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#EAF6F8;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#EAF6F8;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">off-white · 19:1</span></div>
             <div style="padding:8px 10px; background:#0A1419;">
               <span style="font-size:11px; font-weight:500; color:#EAF6F8; display:block;">bg</span>
               <span style="font-size:10px; color:#3FC4DC; font-family:monospace; display:block;">#000000</span>
@@ -926,7 +959,7 @@ body {
             </div>
           </div>
           <div style="border-radius:10px; overflow:hidden; border:1px solid #1E3640;">
-            <div style="height:60px; background:#0A1419;"></div>
+            <div style="height:60px; background:#0A1419;  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#EAF6F8;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#EAF6F8;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">off-white · 17:1</span></div>
             <div style="padding:8px 10px; background:#0A1419;">
               <span style="font-size:11px; font-weight:500; color:#EAF6F8; display:block;">surface</span>
               <span style="font-size:10px; color:#3FC4DC; font-family:monospace; display:block;">#0A1419</span>
@@ -934,7 +967,7 @@ body {
             </div>
           </div>
           <div style="border-radius:10px; overflow:hidden; border:1px solid #1E3640;">
-            <div style="height:60px; background:#12222A;"></div>
+            <div style="height:60px; background:#12222A;  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#EAF6F8;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#EAF6F8;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">off-white · 15:1</span></div>
             <div style="padding:8px 10px; background:#0A1419;">
               <span style="font-size:11px; font-weight:500; color:#EAF6F8; display:block;">surface-raised</span>
               <span style="font-size:10px; color:#3FC4DC; font-family:monospace; display:block;">#12222A</span>
@@ -942,7 +975,7 @@ body {
             </div>
           </div>
           <div style="border-radius:10px; overflow:hidden; border:1px solid #1E3640;">
-            <div style="height:60px; background:#1E3640;"></div>
+            <div style="height:60px; background:#1E3640;  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#EAF6F8;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#EAF6F8;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">off-white · 11:1</span></div>
             <div style="padding:8px 10px; background:#0A1419;">
               <span style="font-size:11px; font-weight:500; color:#EAF6F8; display:block;">border</span>
               <span style="font-size:10px; color:#3FC4DC; font-family:monospace; display:block;">#1E3640</span>
@@ -985,7 +1018,7 @@ body {
         <div style="font-size:12px; color:#8FA9B2; margin-bottom:12px; line-height:1.6;">Slightly lighter than light mode · needs extra brightness to read on black.</div>
         <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(140px,1fr)); gap:8px;">
           <div style="border-radius:10px; overflow:hidden; border:1px solid #1E3640;">
-            <div style="height:60px; background:#45E0A0;"></div>
+            <div style="height:60px; background:#45E0A0;  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 11:1</span></div>
             <div style="padding:8px 10px; background:#0A1419;">
               <span style="font-size:11px; font-weight:500; color:#EAF6F8; display:block;">success</span>
               <span style="font-size:10px; color:#45E0A0; font-family:monospace; display:block;">#45E0A0</span>
@@ -993,7 +1026,7 @@ body {
             </div>
           </div>
           <div style="border-radius:10px; overflow:hidden; border:1px solid #1E3640;">
-            <div style="height:60px; background:#FFA552;"></div>
+            <div style="height:60px; background:#FFA552;  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 9.1:1</span></div>
             <div style="padding:8px 10px; background:#0A1419;">
               <span style="font-size:11px; font-weight:500; color:#EAF6F8; display:block;">warning</span>
               <span style="font-size:10px; color:#FFA552; font-family:monospace; display:block;">#FFA552</span>
@@ -1001,7 +1034,7 @@ body {
             </div>
           </div>
           <div style="border-radius:10px; overflow:hidden; border:1px solid #1E3640;">
-            <div style="height:60px; background:#FF7A7E;"></div>
+            <div style="height:60px; background:#FF7A7E;  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 7.1:1</span></div>
             <div style="padding:8px 10px; background:#0A1419;">
               <span style="font-size:11px; font-weight:500; color:#EAF6F8; display:block;">error</span>
               <span style="font-size:10px; color:#FF7A7E; font-family:monospace; display:block;">#FF7A7E</span>
@@ -1009,7 +1042,7 @@ body {
             </div>
           </div>
           <div style="border-radius:10px; overflow:hidden; border:1px solid #1E3640;">
-            <div style="height:60px; background:#A6AEFF;"></div>
+            <div style="height:60px; background:#A6AEFF;  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 8.6:1</span></div>
             <div style="padding:8px 10px; background:#0A1419;">
               <span style="font-size:11px; font-weight:500; color:#EAF6F8; display:block;">info</span>
               <span style="font-size:10px; color:#A6AEFF; font-family:monospace; display:block;">#A6AEFF</span>
@@ -2033,8 +2066,8 @@ body {
     Community-scoped token (derived from the signature gradient · not added to the global <span class="code">:root</span> block): <span class="code">--accent-soft: #FF8FC2</span> — the lighter pink already in the signature gradient (<span class="code">…#FFE3EF → #FF8FC2 → #FF4D97</span>). Used for the soft chip outline and its pressed fill.
   </div>
   <div class="swatch-grid">
-    <div class="swatch"><div class="swatch-color" style="background:#FF4D97;"></div><div class="swatch-info"><span class="swatch-name">accent</span><span class="swatch-hex">#FF4D97</span><span class="swatch-use">new-activity + chip text/icon</span></div></div>
-    <div class="swatch"><div class="swatch-color" style="background:#FF8FC2;"></div><div class="swatch-info"><span class="swatch-name">accent-soft</span><span class="swatch-hex">#FF8FC2</span><span class="swatch-use">chip outline + press</span></div></div>
+    <div class="swatch"><div class="swatch-color" style="background:#FF4D97; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · lg · 5.7:1</span></div><div class="swatch-info"><span class="swatch-name">accent</span><span class="swatch-hex">#FF4D97</span><span class="swatch-use">new-activity + chip text/icon</span></div></div>
+    <div class="swatch"><div class="swatch-color" style="background:#FF8FC2; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 8.4:1</span></div><div class="swatch-info"><span class="swatch-name">accent-soft</span><span class="swatch-hex">#FF8FC2</span><span class="swatch-use">chip outline + press</span></div></div>
   </div>
 </div>
 
@@ -2108,14 +2141,14 @@ body {
   <div class="ds-note">appa-theme's reward. Every post you share to <strong>appa-theme</strong> presses one botanical specimen. Open the garden and <strong>press &amp; hold to unfurl</strong> the new one (echoing the breathe-bar hold); it joins your collection under a glass <strong>bell-jar cloche</strong>, with a mini-cloche teaser on the Hub. All chrome stays DS glass + teal · <strong>only the plants use ink.</strong> A serif (EB Garamond, italic) is added for Latin binomials only.</div>
   <div style="font-size:11px;color:var(--text-muted);font-family:var(--font-mono);margin-bottom:8px;">Botanical ink · the one sanctioned non-DS palette · pressed-plant illustrations only</div>
   <div class="swatch-grid">
-    <div class="swatch"><div class="swatch-color" style="background:#5a4a30;"></div><div class="swatch-info"><span class="swatch-name">ink</span><span class="swatch-hex">#5A4A30</span><span class="swatch-use">stems · outlines</span></div></div>
-    <div class="swatch"><div class="swatch-color" style="background:#9aa977;"></div><div class="swatch-info"><span class="swatch-name">sage</span><span class="swatch-hex">#9AA977</span><span class="swatch-use">leaves</span></div></div>
-    <div class="swatch"><div class="swatch-color" style="background:#7f8c58;"></div><div class="swatch-info"><span class="swatch-name">olive</span><span class="swatch-hex">#7F8C58</span><span class="swatch-use">deep foliage</span></div></div>
-    <div class="swatch"><div class="swatch-color" style="background:#d2ab56;"></div><div class="swatch-info"><span class="swatch-name">gold</span><span class="swatch-hex">#D2AB56</span><span class="swatch-use">wheat · centres</span></div></div>
-    <div class="swatch"><div class="swatch-color" style="background:#c4684e;"></div><div class="swatch-info"><span class="swatch-name">poppy</span><span class="swatch-hex">#C4684E</span><span class="swatch-use">warm blooms</span></div></div>
-    <div class="swatch"><div class="swatch-color" style="background:#a88fbe;"></div><div class="swatch-info"><span class="swatch-name">lavender</span><span class="swatch-hex">#A88FBE</span><span class="swatch-use">cool blooms</span></div></div>
-    <div class="swatch"><div class="swatch-color" style="background:#8a6b43;"></div><div class="swatch-info"><span class="swatch-name">brown</span><span class="swatch-hex">#8A6B43</span><span class="swatch-use">branches</span></div></div>
-    <div class="swatch"><div class="swatch-color" style="background:#efe7d2;border:var(--bd-subtle);"></div><div class="swatch-info"><span class="swatch-name">cream</span><span class="swatch-hex">#EFE7D2</span><span class="swatch-use">pale petals</span></div></div>
+    <div class="swatch"><div class="swatch-color" style="background:#5a4a30; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#EAF6F8;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#EAF6F8;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">off-white · 7.7:1</span></div><div class="swatch-info"><span class="swatch-name">ink</span><span class="swatch-hex">#5A4A30</span><span class="swatch-use">stems · outlines</span></div></div>
+    <div class="swatch"><div class="swatch-color" style="background:#9aa977; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 7.0:1</span></div><div class="swatch-info"><span class="swatch-name">sage</span><span class="swatch-hex">#9AA977</span><span class="swatch-use">leaves</span></div></div>
+    <div class="swatch"><div class="swatch-color" style="background:#7f8c58; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 4.9:1</span></div><div class="swatch-info"><span class="swatch-name">olive</span><span class="swatch-hex">#7F8C58</span><span class="swatch-use">deep foliage</span></div></div>
+    <div class="swatch"><div class="swatch-color" style="background:#d2ab56; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 8.2:1</span></div><div class="swatch-info"><span class="swatch-name">gold</span><span class="swatch-hex">#D2AB56</span><span class="swatch-use">wheat · centres</span></div></div>
+    <div class="swatch"><div class="swatch-color" style="background:#c4684e; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 4.6:1</span></div><div class="swatch-info"><span class="swatch-name">poppy</span><span class="swatch-hex">#C4684E</span><span class="swatch-use">warm blooms</span></div></div>
+    <div class="swatch"><div class="swatch-color" style="background:#a88fbe; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 6.2:1</span></div><div class="swatch-info"><span class="swatch-name">lavender</span><span class="swatch-hex">#A88FBE</span><span class="swatch-use">cool blooms</span></div></div>
+    <div class="swatch"><div class="swatch-color" style="background:#8a6b43; display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#EAF6F8;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#EAF6F8;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">off-white · 4.5:1</span></div><div class="swatch-info"><span class="swatch-name">brown</span><span class="swatch-hex">#8A6B43</span><span class="swatch-use">branches</span></div></div>
+    <div class="swatch"><div class="swatch-color" style="background:#efe7d2;border:var(--bd-subtle); display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:8px;line-height:1;opacity:.82;letter-spacing:.02em;">dark · 14:1</span></div><div class="swatch-info"><span class="swatch-name">cream</span><span class="swatch-hex">#EFE7D2</span><span class="swatch-use">pale petals</span></div></div>
   </div>
   <div style="background:var(--primary-tint);border-radius:var(--r-lg);padding:var(--sp-5);margin-top:var(--sp-3);display:flex;align-items:center;gap:var(--sp-5);flex-wrap:wrap;">
     <div style="position:relative;width:90px;flex-shrink:0;">
