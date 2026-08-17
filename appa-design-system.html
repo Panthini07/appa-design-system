@@ -58,8 +58,6 @@
   --skeleton-sheen: #F4F7FC;
 
   /* --- SEMANTIC --- */
-  --success:        #14D49A;
-  --warning:        #FF8A3D;
   --error:          #FF5A5F;
   --info:           #8B93F2;
 
@@ -72,8 +70,6 @@
   --on-accent-muted:   #3A0A1E;  /* 5.4:1 · secondary labels on a pink fill */
   --on-accent-text:    #FFFFFF;  /* 4.2:1 · large/bold only (deep rose as fill) */
   --on-accent-tint:    #E0357F;  /* 3.5:1 · the hue's own text ink on its tint */
-  --on-success:        #16181C;  /* 9.2:1  */
-  --on-warning:        #16181C;  /* 7.6:1  */
   --on-error:          #16181C;  /* 5.8:1  */
   --on-info:           #16181C;  /* 6.4:1  */
 
@@ -203,8 +199,6 @@
   --skeleton-base:  #12222A;
   --skeleton-sheen: #1E3640;
 
-  --success: #45E0A0;
-  --warning: #FFA552;
   --error:   #FF7A7E;
   --info:    #A6AEFF;
 
@@ -217,8 +211,6 @@
   --on-accent-muted:   #FBE0EE;  /* 5.1:1 · soft-pink secondary labels on magenta */
   --on-accent-text:    #16181C;  /* 5.9:1 */
   --on-accent-tint:    #F060A6;  /* 3.9:1 · the hue's own text ink on its tint */
-  --on-success:        #16181C;  /* 10.5:1 */
-  --on-warning:        #16181C;  /* 9.1:1 */
   --on-error:          #16181C;  /* 7.1:1 */
   --on-info:           #16181C;  /* 8.6:1 */
 
@@ -1243,7 +1235,7 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
           <tr><td>Line</td><td><span class="code">--border</span></td><td>#E6EAF2</td><td>#1E3640</td><td>One border value app-wide, at 0.5px or 1px · section 5.</td></tr>
           <tr><td>Body ink</td><td><span class="code">--text</span></td><td>#16181C</td><td>#EAF6F8</td><td>Body and headings.</td></tr>
           <tr><td>Secondary ink</td><td><span class="code">--text-muted</span></td><td>#5C6470</td><td>#8FA9B2</td><td>Captions, metadata, mono labels.</td></tr>
-          <tr><td>Status</td><td><span class="code">--success --warning --error --info</span></td><td>4 hues</td><td>4 hues</td><td>Meaning only, never decoration. Values below.</td></tr>
+          <tr><td>Status</td><td><span class="code">--error --info</span></td><td>2 hues</td><td>2 hues</td><td>Meaning only, never decoration. Values below.</td></tr>
           <tr><td>Chart hue</td><td><span class="code">--data-*</span></td><td>7 hues</td><td>7 hues</td><td>Every chart draws from the one shared palette · section 11.</td></tr>
           <tr><td>Scrim</td><td><span class="code">--overlay</span></td><td>rgba(22,24,28,.35)</td><td>rgba(0,0,0,.6)</td><td>Every scrim blurs <span class="code">--overlay-blur</span> 2px.</td></tr>
         </tbody>
@@ -1273,8 +1265,6 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
           <tr><td><span style="display:inline-block;padding:3px 10px;border-radius:var(--r-xs);background:#FF4D97;color:#3A0A1E;font-weight:600;">--accent</span></td><td><span class="code">--on-accent-muted</span></td><td>#3A0A1E</td><td>5.4:1</td><td>Secondary labels on a pink fill, any size</td></tr>
           <tr><td><span style="display:inline-block;padding:3px 10px;border-radius:var(--r-xs);background:#E0357F;color:#FFFFFF;font-weight:600;">--accent-text</span> as fill</td><td><span class="code">--on-accent-text</span></td><td>#FFFFFF</td><td>4.2:1</td><td>Large or bold text; not small print</td></tr>
           <tr><td><span style="display:inline-block;padding:3px 10px;border-radius:var(--r-xs);background:#FFE3EF;color:#E0357F;font-weight:600;">--accent-tint</span></td><td><span class="code">--on-accent-tint</span></td><td>#E0357F</td><td>3.5:1</td><td>Large or bold text, 15px+, weight 600+</td></tr>
-          <tr><td><span style="display:inline-block;padding:3px 10px;border-radius:var(--r-xs);background:#14D49A;color:#16181C;font-weight:600;">--success</span></td><td><span class="code">--on-success</span></td><td>#16181C</td><td>9.2:1</td><td>Any text, any size</td></tr>
-          <tr><td><span style="display:inline-block;padding:3px 10px;border-radius:var(--r-xs);background:#FF8A3D;color:#16181C;font-weight:600;">--warning</span></td><td><span class="code">--on-warning</span></td><td>#16181C</td><td>7.6:1</td><td>Any text, any size. Orange marks a fact · something has a date. It never applies pressure, and it never appears in DIY or Badges.</td></tr>
           <tr><td><span style="display:inline-block;padding:3px 10px;border-radius:var(--r-xs);background:#FF5A5F;color:#16181C;font-weight:600;">--error</span></td><td><span class="code">--on-error</span></td><td>#16181C</td><td>5.8:1</td><td>Any text, any size</td></tr>
           <tr><td><span style="display:inline-block;padding:3px 10px;border-radius:var(--r-xs);background:#8B93F2;color:#16181C;font-weight:600;">--info</span></td><td><span class="code">--on-info</span></td><td>#16181C</td><td>6.4:1</td><td>Any text, any size</td></tr>
           <tr><td><span style="display:inline-block;padding:3px 10px;border-radius:var(--r-xs);background:#FFFFFF;color:#16181C;font-weight:600;border:0.5px solid #E6EAF2;">--bg</span> · <span style="display:inline-block;padding:3px 10px;border-radius:var(--r-xs);background:#FCFDFF;color:#16181C;font-weight:600;border:0.5px solid #E6EAF2;">--surface</span></td><td><span class="code">--text</span> · <span class="code">--text-muted</span></td><td>#16181C · #5C6470</td><td>17.8:1 · 6.0:1</td><td>Any text, any size</td></tr>
@@ -1295,8 +1285,6 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
           <tr><td><span style="display:inline-block;padding:3px 10px;border-radius:var(--r-xs);background:#B31B6F;color:#FBE0EE;font-weight:600;">--accent</span></td><td><span class="code">--on-accent-muted</span></td><td>#FBE0EE</td><td>5.1:1</td><td>Secondary labels on a pink fill, any size</td></tr>
           <tr><td><span style="display:inline-block;padding:3px 10px;border-radius:var(--r-xs);background:#F060A6;color:#16181C;font-weight:600;">--accent-text</span> as fill</td><td><span class="code">--on-accent-text</span></td><td>#16181C</td><td>5.9:1</td><td>Any text, any size</td></tr>
           <tr><td><span style="display:inline-block;padding:3px 10px;border-radius:var(--r-xs);background:#6C0E42;color:#F060A6;font-weight:600;">--accent-tint</span></td><td><span class="code">--on-accent-tint</span></td><td>#F060A6</td><td>3.9:1</td><td>Large or bold text, 15px+, weight 600+</td></tr>
-          <tr><td><span style="display:inline-block;padding:3px 10px;border-radius:var(--r-xs);background:#45E0A0;color:#16181C;font-weight:600;">--success</span></td><td><span class="code">--on-success</span></td><td>#16181C</td><td>10.5:1</td><td>Any text, any size</td></tr>
-          <tr><td><span style="display:inline-block;padding:3px 10px;border-radius:var(--r-xs);background:#FFA552;color:#16181C;font-weight:600;">--warning</span></td><td><span class="code">--on-warning</span></td><td>#16181C</td><td>9.1:1</td><td>Any text, any size</td></tr>
           <tr><td><span style="display:inline-block;padding:3px 10px;border-radius:var(--r-xs);background:#FF7A7E;color:#16181C;font-weight:600;">--error</span></td><td><span class="code">--on-error</span></td><td>#16181C</td><td>7.1:1</td><td>Any text, any size</td></tr>
           <tr><td><span style="display:inline-block;padding:3px 10px;border-radius:var(--r-xs);background:#A6AEFF;color:#16181C;font-weight:600;">--info</span></td><td><span class="code">--on-info</span></td><td>#16181C</td><td>8.6:1</td><td>Any text, any size</td></tr>
           <tr><td><span style="display:inline-block;padding:3px 10px;border-radius:var(--r-xs);background:#000000;color:#EAF6F8;font-weight:600;border:0.5px solid #1E3640;">--bg</span> · <span style="display:inline-block;padding:3px 10px;border-radius:var(--r-xs);background:#12222A;color:#EAF6F8;font-weight:600;border:0.5px solid #1E3640;">--surface-raised</span></td><td><span class="code">--text</span> · <span class="code">--text-muted</span></td><td>#EAF6F8 · #8FA9B2</td><td>19.0:1 · 6.6:1</td><td>Any text, any size</td></tr>
@@ -1441,18 +1429,8 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
   </div>
 
   <div class="ds-section" id="color-semantic">
-    <div class="ds-section-title">Semantic · 4 tokens · drawn from the palette</div>
-    <div class="ds-note">Use a semantic hue only when it carries meaning: orange is deadline urgency, coral is error, green is done, periwinkle is a calm tip. <strong>A status chip is a tinted pill with a 10px dot and darkened ink</strong>, not a filled block · a filled semantic surface takes <span class="code">--on-*</span> ink from the table above. No red filled button exists in Appa · section 9.</div>
-    <div class="semantic-row">
-      <div class="sem-chip" style="background:#E8FBF4; border-color:rgba(20,212,154,0.25); color:#0a7a54;">
-        <span style="width:10px;height:10px;border-radius:50%;background:#14D49A;display:inline-block;flex-shrink:0;"></span> Success #14D49A · Done / on-track
-      </div>
-    </div>
-    <div class="semantic-row">
-      <div class="sem-chip" style="background:#FFF3EA; border-color:rgba(255,138,61,0.25); color:#8A3A00;">
-        <span style="width:10px;height:10px;border-radius:50%;background:#FF8A3D;display:inline-block;flex-shrink:0;"></span> Warning #FF8A3D · Due soon
-      </div>
-    </div>
+    <div class="ds-section-title">Semantic · 2 tokens · drawn from the palette</div>
+    <div class="ds-note">Use a semantic hue only when it carries meaning: coral is error, periwinkle is a calm tip. Appa carries no done hue and no deadline hue · a finished or dated thing is said in words. <strong>A status chip is a tinted pill with a 10px dot and darkened ink</strong>, not a filled block · a filled semantic surface takes <span class="code">--on-*</span> ink from the table above. No red filled button exists in Appa · section 9.</div>
     <div class="semantic-row">
       <div class="sem-chip" style="background:#FFF0F0; border-color:rgba(255,90,95,0.25); color:#9E1B20;">
         <span style="width:10px;height:10px;border-radius:50%;background:#FF5A5F;display:inline-block;flex-shrink:0;"></span> Error #FF5A5F · Overdue
@@ -1629,25 +1607,9 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
 
       <!-- SEMANTIC -->
       <div>
-        <div style="font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:#8FA9B2; margin-bottom:10px; padding-bottom:8px; border-bottom:0.5px solid #1E3640;">Semantic · 4 tokens</div>
+        <div style="font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:#8FA9B2; margin-bottom:10px; padding-bottom:8px; border-bottom:0.5px solid #1E3640;">Semantic · 2 tokens</div>
         <div style="font-size:12px; color:#8FA9B2; margin-bottom:12px; line-height:1.6;">Lifted above the light values so they still read on black. Each one keeps dark ink.</div>
         <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(140px,1fr)); gap:8px;">
-          <div style="border-radius:10px; overflow:hidden; border:1px solid #1E3640;">
-            <div style="height:60px; background:#45E0A0;  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:10px;line-height:1;opacity:.82;letter-spacing:.02em;">#16181C · 10.5:1</span></div>
-            <div style="padding:8px 10px; background:#0A1419;">
-              <span style="font-size:11px; font-weight:500; color:#EAF6F8; display:block;">success</span>
-              <span style="font-size:10px; color:#45E0A0; font-family:monospace; display:block;">#45E0A0</span>
-              <span style="font-size:10px; color:#8FA9B2; display:block; margin-top:2px;">Done / on-track (teal-green)</span>
-            </div>
-          </div>
-          <div style="border-radius:10px; overflow:hidden; border:1px solid #1E3640;">
-            <div style="height:60px; background:#FFA552;  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:10px;line-height:1;opacity:.82;letter-spacing:.02em;">#16181C · 9.1:1</span></div>
-            <div style="padding:8px 10px; background:#0A1419;">
-              <span style="font-size:11px; font-weight:500; color:#EAF6F8; display:block;">warning</span>
-              <span style="font-size:10px; color:#FFA552; font-family:monospace; display:block;">#FFA552</span>
-              <span style="font-size:10px; color:#8FA9B2; display:block; margin-top:2px;">Due soon (orange)</span>
-            </div>
-          </div>
           <div style="border-radius:10px; overflow:hidden; border:1px solid #1E3640;">
             <div style="height:60px; background:#FF7A7E;  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;"><span style="color:#16181C;font-weight:700;font-size:15px;line-height:1;">Aa</span><span style="color:#16181C;font-size:10px;line-height:1;opacity:.82;letter-spacing:.02em;">#16181C · 7.1:1</span></div>
             <div style="padding:8px 10px; background:#0A1419;">
@@ -1702,7 +1664,7 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
         <thead><tr><th>Face</th><th>Token</th><th>Job</th><th>Limit</th></tr></thead>
         <tbody>
           <tr><td><strong>Google Sans Flex</strong></td><td><span class="code">--font-sans</span> · <span class="code">--font-display</span></td><td>Body, UI, headings, buttons, and every figure</td><td>No limit · it is the default for anything unlisted</td></tr>
-          <tr><td><strong>EB Garamond</strong></td><td><span class="code">--font-serif</span></td><td>Accent lines · roman for a title, italic for feeling and for the option just chosen</td><td>Two uses per screen · 19px and up · never a paragraph</td></tr>
+          <tr><td><strong>EB Garamond</strong></td><td><span class="code">--font-serif</span></td><td>Accent lines · roman for a title, italic for feeling and for an instruction that asks for a breath</td><td>Two uses per screen · 19px and up · never a paragraph</td></tr>
           <tr><td><strong>Google Sans Mono</strong></td><td><span class="code">--font-mono</span></td><td>Micro-labels: axes, timestamps, counts-as-caption, page eyebrows</td><td>11px only · 0.04–0.08em tracking · lowercase or uppercase</td></tr>
         </tbody>
       </table>
@@ -1809,7 +1771,7 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
 
   <div class="ds-section" id="type-styles">
     <div class="ds-section-title">Styles</div>
-    <div class="ds-note">Weight carries emphasis: 400 reads, 500 labels, 600 acts, 700 titles and figures. Colour carries the rest · <span class="code">--text</span> for content, <span class="code">--text-muted</span> for support, <span class="code">--primary</span> for a link, <span class="code">--accent-text</span> for an accent link. Italic Garamond is the one voice that carries feeling, and a chosen answer.</div>
+    <div class="ds-note">Weight carries emphasis: 400 reads, 500 labels, 600 acts, 700 titles and figures. Colour carries the rest · <span class="code">--text</span> for content, <span class="code">--text-muted</span> for support, <span class="code">--primary</span> for a link, <span class="code">--accent-text</span> for an accent link. Italic Garamond is the one voice that carries feeling.</div>
     <div class="style-grid">
       <div class="style-card">
         <div class="style-card-label">FULL-CAPS / LABEL · 10px · 700 · 0.1em</div>
@@ -2750,7 +2712,7 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
       </div>
     </div>
     <div class="ds-row" style="gap:var(--sp-5);margin-top:var(--sp-5);">
-      <div style="flex:1;min-width:180px;padding:var(--sp-4);background:color-mix(in srgb,var(--success) 8%,transparent);border:1px solid color-mix(in srgb,var(--success) 25%,transparent);border-radius:var(--r-md);font-size:12px;color:var(--text);line-height:1.6;"><strong style="color:var(--primary-strong);">Do</strong> keep clear space · use on a solid chip · scale proportionally</div>
+      <div style="flex:1;min-width:180px;padding:var(--sp-4);background:var(--primary-tint);border:1px solid color-mix(in srgb,var(--primary) 25%,transparent);border-radius:var(--r-md);font-size:12px;color:var(--text);line-height:1.6;"><strong style="color:var(--primary-strong);">Do</strong> keep clear space · use on a solid chip · scale proportionally</div>
       <div style="flex:1;min-width:180px;padding:var(--sp-4);background:color-mix(in srgb,var(--error) 8%,transparent);border:1px solid color-mix(in srgb,var(--error) 25%,transparent);border-radius:var(--r-md);font-size:12px;color:var(--text);line-height:1.6;"><strong style="color:var(--error);">Don't</strong> stretch, recolour the teal, add shadows, or place on busy photos</div>
     </div>
   </div>
@@ -3388,8 +3350,8 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
       <span class="tag">Learn Python</span>
       <span class="tag tag-primary">p-perfectionist ★</span>
       <span class="tag tag-accent">Avoidance</span>
-      <span class="tag" style="background:color-mix(in srgb,var(--success) 12%,transparent);color:var(--success);border-color:color-mix(in srgb,var(--success) 25%,transparent);">Done ✓</span>
-      <span class="tag" style="background:color-mix(in srgb,var(--warning) 12%,transparent);color:var(--warning);border-color:color-mix(in srgb,var(--warning) 25%,transparent);">Due soon</span>
+      <span class="tag" style="background:var(--primary-tint);color:var(--primary-strong);border-color:color-mix(in srgb,var(--primary) 25%,transparent);">Done ✓</span>
+      <span class="tag" style="background:var(--surface);color:var(--text-muted);border-color:var(--border);">Due soon</span>
       <span class="tag" style="background:color-mix(in srgb,var(--error) 10%,transparent);color:var(--error);border-color:color-mix(in srgb,var(--error) 25%,transparent);">Overdue</span>
       <span class="tag" style="background:color-mix(in srgb,var(--info) 10%,transparent);color:var(--info);border-color:color-mix(in srgb,var(--info) 25%,transparent);">Tip</span>
     </div>
@@ -4233,7 +4195,7 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
       <div class="ds-col"><div style="width:64px;height:44px;border-radius:var(--r-md);background:var(--data-6);border:var(--bd-subtle);box-shadow:var(--shadow-xs);"></div><div class="ds-label">--data-6</div></div>
       <div class="ds-col"><div style="width:64px;height:44px;border-radius:var(--r-md);background:var(--data-7);border:var(--bd-subtle);box-shadow:var(--shadow-xs);"></div><div class="ds-label">--data-7</div></div>
     </div>
-    <div class="ds-note"><span class="code">--data-3</span>, <span class="code">--data-6</span> and <span class="code">--data-7</span> sit on the same values as <span class="code">--info</span>, <span class="code">--warning</span> and <span class="code">--success</span>. <strong>A data hue that coincides with a semantic hue carries no meaning in a chart</strong> · orange in a chart is a category, not a warning. Status inside a data screen is carried by words and by the semantic components in section 9, never by a series colour.</div>
+    <div class="ds-note"><span class="code">--data-3</span> sits on the same value as <span class="code">--info</span>, and <span class="code">--data-6</span> and <span class="code">--data-7</span> sit on hues the palette carries for charts alone. <strong>A data hue that coincides with a semantic hue carries no meaning in a chart</strong> · periwinkle in a chart is a category, not a tip. Status inside a data screen is carried by words and by the semantic components in section 9, never by a series colour.</div>
     <div class="rules" style="margin-bottom:var(--sp-5);">
       <div class="rule dont"><b>Don't</b>Spend teal or accent pink on an ordinary category, or use red for a low number. Red means error.</div>
     </div>
@@ -4335,8 +4297,8 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
     <div class="table-scroll"><table class="table" style="background:var(--surface);border-radius:var(--r-lg);overflow:hidden;border:var(--bd-subtle);margin-bottom:var(--sp-5);">
       <thead><tr><th>Layer</th><th>Selector</th><th>What it holds</th></tr></thead>
       <tbody>
-        <tr><td><strong>Light</strong></td><td><span class="code">[data-theme="light"], :root</span></td><td>The whole system · 124 tokens. Light is the base, not an alternative.</td></tr>
-        <tr><td><strong>Dark</strong></td><td><span class="code">[data-theme="dark"]</span></td><td>57 overrides · colour, ink, shadow, ramp and data hues only. Everything else inherits.</td></tr>
+        <tr><td><strong>Light</strong></td><td><span class="code">[data-theme="light"], :root</span></td><td>The whole system · 120 tokens. Light is the base, not an alternative.</td></tr>
+        <tr><td><strong>Dark</strong></td><td><span class="code">[data-theme="dark"]</span></td><td>53 overrides · colour, ink, shadow, ramp and data hues only. Everything else inherits.</td></tr>
       </tbody>
     </table></div>
     <div class="rules" style="margin-bottom:var(--sp-5);">
@@ -4399,8 +4361,6 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
   <span class="tk">--skeleton-sheen</span>:     <span class="vl">#F4F7FC</span>;   <span class="cm">/* sheen */</span>
 
   <span class="cm">/* ---- SEMANTIC ---- */</span>
-  <span class="tk">--success</span>:            <span class="vl">#14D49A</span>;   <span class="cm">/* success */</span>
-  <span class="tk">--warning</span>:            <span class="vl">#FF8A3D</span>;   <span class="cm">/* warning */</span>
   <span class="tk">--error</span>:              <span class="vl">#FF5A5F</span>;   <span class="cm">/* error */</span>
   <span class="tk">--info</span>:               <span class="vl">#8B93F2</span>;   <span class="cm">/* info */</span>
 
@@ -4415,8 +4375,6 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
   <span class="tk">--on-accent-muted</span>:    <span class="vl">#3A0A1E</span>;   <span class="cm">/* secondary · 5.4:1 */</span>
   <span class="tk">--on-accent-text</span>:     <span class="vl">#FFFFFF</span>;   <span class="cm">/* rose · 4.2:1 · large or bold */</span>
   <span class="tk">--on-accent-tint</span>:     <span class="vl">#E0357F</span>;   <span class="cm">/* wash · 3.5:1 */</span>
-  <span class="tk">--on-success</span>:         <span class="vl">#16181C</span>;   <span class="cm">/* success · 9.2:1 */</span>
-  <span class="tk">--on-warning</span>:         <span class="vl">#16181C</span>;   <span class="cm">/* warning · 7.6:1 */</span>
   <span class="tk">--on-error</span>:           <span class="vl">#16181C</span>;   <span class="cm">/* error · 5.8:1 */</span>
   <span class="tk">--on-info</span>:            <span class="vl">#16181C</span>;   <span class="cm">/* info · 6.4:1 */</span>
 
@@ -4570,8 +4528,6 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
   <span class="tk">--skeleton-sheen</span>: <span class="vl">#1E3640</span>;   <span class="cm">/* sheen */</span>
 
   <span class="cm">/* ---- SEMANTIC ---- */</span>
-  <span class="tk">--success</span>:        <span class="vl">#45E0A0</span>;   <span class="cm">/* success */</span>
-  <span class="tk">--warning</span>:        <span class="vl">#FFA552</span>;   <span class="cm">/* warning */</span>
   <span class="tk">--error</span>:          <span class="vl">#FF7A7E</span>;   <span class="cm">/* error */</span>
   <span class="tk">--info</span>:           <span class="vl">#A6AEFF</span>;   <span class="cm">/* info */</span>
 
@@ -4584,8 +4540,6 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
   <span class="tk">--on-accent-muted</span>:   <span class="vl">#FBE0EE</span>;   <span class="cm">/* secondary · 5.1:1 */</span>
   <span class="tk">--on-accent-text</span>:    <span class="vl">#16181C</span>;   <span class="cm">/* rose · 5.9:1 */</span>
   <span class="tk">--on-accent-tint</span>:    <span class="vl">#F060A6</span>;   <span class="cm">/* wash · 3.9:1 */</span>
-  <span class="tk">--on-success</span>:        <span class="vl">#16181C</span>;   <span class="cm">/* success · 10.5:1 */</span>
-  <span class="tk">--on-warning</span>:        <span class="vl">#16181C</span>;   <span class="cm">/* warning · 9.1:1 */</span>
   <span class="tk">--on-error</span>:          <span class="vl">#16181C</span>;   <span class="cm">/* error · 7.1:1 */</span>
   <span class="tk">--on-info</span>:           <span class="vl">#16181C</span>;   <span class="cm">/* info · 8.6:1 */</span>
 
@@ -4675,7 +4629,7 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
         <tr><td style="color:var(--text-muted);">10</td><td><strong style="color:var(--text);">Internal blocks</strong></td><td>Beliefs and values, then identity. The deepest step, and the last.</td><td style="color:var(--text-muted);">All three</td></tr>
       </tbody>
     </table></div>
-    <div class="ds-note" style="margin-top:var(--sp-5);"><strong>Step 1 uses the instrument in section 17, unchanged.</strong> The five answers are fixed and never reworded: <span class="code">not me at all</span> · <span class="code">not really me</span> · <span class="code">me in parts</span> · <span class="code">mostly me</span> · <span class="code">very much me</span>. Only the prompt above the track changes, from a statement about the self to one about today. There is no second rating instrument in Appa, and no confirm button on step 1 · placing yourself on the scale advances.</div>
+    <div class="ds-note" style="margin-top:var(--sp-5);"><strong>Step 1 uses the instrument in section 17, unchanged.</strong> The five answers are fixed and never reworded: <span class="code">not at all me</span> · <span class="code">not really me</span> · <span class="code">me in parts</span> · <span class="code">mostly me</span> · <span class="code">very much me</span>. Only the prompt above the track changes, from a statement about the self to one about today. There is no second rating instrument in Appa, and no confirm button on step 1 · placing yourself on the scale advances.</div>
     <div style="max-width:420px;margin-bottom:var(--sp-5);">
       <div class="mono-label" style="letter-spacing:0.06em;margin-bottom:14px;">how much did that pull at you today?</div>
       <div style="position:relative;height:20px;margin:0 10px;">
@@ -4687,12 +4641,12 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
         <div style="position:absolute;top:3px;left:calc(75% - 7px);width:14px;height:14px;border-radius:50%;background:var(--border);"></div>
         <div style="position:absolute;top:3px;left:calc(100% - 7px);width:14px;height:14px;border-radius:50%;background:var(--border);"></div>
       </div>
-      <div style="display:flex;justify-content:space-between;margin-top:12px;">
-        <span class="mono-label" style="letter-spacing:0.05em;">not me at all</span>
+      <div style="position:relative;display:flex;justify-content:space-between;margin:12px 10px 0;">
+        <span class="mono-label" style="letter-spacing:0.05em;">not at all me</span>
+        <span style="position:absolute;left:50%;transform:translateX(-50%);font-size:13px;font-weight:700;color:var(--primary-strong);white-space:nowrap;">me in parts</span>
         <span class="mono-label" style="letter-spacing:0.05em;">very much me</span>
       </div>
-      <div style="text-align:center;margin-top:14px;font-family:var(--font-serif);font-style:italic;font-size:22px;font-weight:600;color:var(--text);">me in parts</div>
-      <div class="ds-label" style="margin-top:8px;">the section 17 scale, prompted to the day</div>
+      <div class="ds-label" style="margin-top:10px;">the section 17 scale, prompted to the day</div>
     </div>
     <div class="ds-note" style="background:var(--surface);border-left-color:var(--text-muted);margin-bottom:0;"><strong>The task pill is the flow's anchor, and it arrives late.</strong> "Working on [task]" appears from the nervous-system reset onwards and never before it, because the task is only settled by then. The emotion rail sits directly under it and shows the step 2 feelings as <strong>equal-sized dots</strong>, never ranked, never resized by intensity. Both hold still while the step content changes beneath them.</div>
   </div>
@@ -5502,19 +5456,19 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
   <summary class="feature-summary">
     <span class="feature-num">17</span>
     <span class="feature-name">P-Type Test</span>
-    <span class="feature-teaser">A long quiet flow · one instrument, and a voice that carries selection.</span>
+    <span class="feature-teaser">A long quiet flow · one instrument, and an answer that names itself.</span>
     <span class="feature-chevron" aria-hidden="true"></span>
   </summary>
   <div class="feature-body">
-<div class="table-scroll"><table class="table feature-exceptions"><thead><tr><th>Aspect</th><th>Rule</th><th>Value</th></tr></thead><tbody><tr><td>Instrument</td><td>One scale answers every statement</td><td>five fixed points</td></tr><tr><td>Gutter</td><td>Focus surface</td><td>24px</td></tr><tr><td>Hairlines</td><td>Rest · holds state · chosen</td><td>0.5px · 1px · 2px teal</td></tr><tr><td>Selection</td><td>The voice carries it, not the fill</td><td>Garamond italic 22 / 600</td></tr><tr><td>CTA</td><td>None on a question screen · choosing advances</td><td>56px elsewhere only</td></tr><tr><td>Eyebrow</td><td>Mono phrase replaces a title bar</td><td>11px · lowercase</td></tr><tr><td>Progress</td><td>Position only, never a number</td><td>3px on --border</td></tr><tr><td>Emoji</td><td>Seven fixed identity marks in a tinted well</td><td>76 / 64 / 17 / 13px</td></tr><tr><td>Gradient</td><td>A printed rule at the top of a letterhead</td><td>3–4px</td></tr><tr><td>Result</td><td>A ranking of all seven, one pink</td><td>32 … 19px ladder</td></tr></tbody></table></div>
+<div class="table-scroll"><table class="table feature-exceptions"><thead><tr><th>Aspect</th><th>Rule</th><th>Value</th></tr></thead><tbody><tr><td>Instrument</td><td>One scale answers every statement</td><td>five fixed points</td></tr><tr><td>Gutter</td><td>Focus surface</td><td>24px</td></tr><tr><td>Hairlines</td><td>Rest · holds state · chosen</td><td>0.5px · 1px · 2px teal</td></tr><tr><td>Selection</td><td>The chosen answer names itself under its node</td><td>teal sans 13 / 700</td></tr><tr><td>CTA</td><td>None on a question screen · choosing advances</td><td>56px elsewhere only</td></tr><tr><td>Eyebrow</td><td>Mono phrase replaces a title bar</td><td>11px · lowercase</td></tr><tr><td>Progress</td><td>Position only, never a number</td><td>3px on --border</td></tr><tr><td>Emoji</td><td>Seven fixed identity marks in a tinted well</td><td>76 / 64 / 17 / 13px</td></tr><tr><td>Gradient</td><td>A printed rule at the top of a letterhead</td><td>3–4px</td></tr><tr><td>Result</td><td>A ranking of all seven, one pink</td><td>32 … 19px ladder</td></tr></tbody></table></div>
 <div class="ds-section">
-  <div class="ds-note" style="margin-bottom:0;"><strong>The P-Type Test is a focus surface on a 24px gutter.</strong> It sets the house hairline rule in its plainest form: <strong>0.5px at rest, 1px only where a control holds state, 2px teal when it is chosen.</strong> <strong>This section owns the answer instrument</strong> · section 13 reuses it exactly as written here and adds nothing of its own. Seven things below are specific to this feature.</div>
+  <div class="ds-note" style="margin-bottom:0;"><strong>The P-Type Test is a focus surface on a 24px gutter.</strong> It sets the house hairline rule in its plainest form: <strong>0.5px at rest, 1px only where a control holds state, 2px teal when it is chosen.</strong> <strong>This section owns the answer instrument</strong> · section 13 reuses it exactly as written here and adds nothing of its own. Eight things below are specific to this feature.</div>
 </div>
 
 <div class="ds-section" id="ptest-scale">
   <div class="ds-section-title">1 · The answer scale</div>
-  <div class="ds-note">Every question is answered on <strong>one instrument · a sliding five-point scale</strong>. The five answers are fixed and never reworded: <strong>not me at all · not really me · me in parts · mostly me · very much me</strong>. The scale is the house range control · geometry in section 9. Tap a point or slide to it. Never number the points, never show a percentage, never offer a second answer treatment.</div>
-  <div class="ds-note"><strong>The chosen answer speaks in the serif voice.</strong> It sits centred below the track in EB Garamond italic at <strong>22px, weight 600</strong>. The two ends are labelled in mono; the three middle points are never labelled on the track. Nothing else on a question screen uses the serif.</div>
+  <div class="ds-note">Every question is answered on <strong>one instrument · a sliding five-point scale</strong>. The five answers are fixed and never reworded: <strong>not at all me · not really me · me in parts · mostly me · very much me</strong>. The scale is the house range control · geometry in section 9. Tap a point or slide to it. Never number the points, never show a percentage, never offer a second answer treatment.</div>
+  <div class="ds-note"><strong>The chosen answer names itself under the selected node.</strong> It sits centred on the node, on the same line as the end labels, in the sans voice at <strong>13px, weight 700, lowercase</strong>, coloured <span class="code">--primary-strong</span> in light and <span class="code">--primary-bright</span> in dark. The two ends are labelled in mono and hold their positions. <strong>Never set the chosen answer as a serif line below the track</strong>, and never let it drift off its node.</div>
   <div style="max-width:420px;margin-top:var(--sp-4);">
     <div class="mono-label" style="letter-spacing:0.06em;margin-bottom:14px;">how true is this for you?</div>
     <div style="position:relative;height:20px;margin:0 10px;">
@@ -5526,12 +5480,12 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
       <div style="position:absolute;top:0;left:calc(75% - 10px);width:20px;height:20px;border-radius:50%;background:var(--primary);box-shadow:0 0 0 3px var(--primary-tint);"></div>
       <div style="position:absolute;top:3px;left:calc(100% - 7px);width:14px;height:14px;border-radius:50%;background:var(--border);"></div>
     </div>
-    <div style="display:flex;justify-content:space-between;margin-top:12px;">
-      <span class="mono-label" style="letter-spacing:0.05em;">not me at all</span>
+    <div style="position:relative;display:flex;justify-content:space-between;margin:12px 10px 0;">
+      <span class="mono-label" style="letter-spacing:0.05em;">not at all me</span>
+      <span style="position:absolute;left:75%;transform:translateX(-50%);font-size:13px;font-weight:700;color:var(--primary-strong);white-space:nowrap;">mostly me</span>
       <span class="mono-label" style="letter-spacing:0.05em;">very much me</span>
     </div>
-    <div style="text-align:center;margin-top:14px;font-family:var(--font-serif);font-style:italic;font-size:22px;font-weight:600;color:var(--text);">mostly me</div>
-    <div class="ds-label" style="margin-top:8px;">ends labelled in mono · the chosen answer speaks below the track in the serif voice, 22/600 italic</div>
+    <div class="ds-label" style="margin-top:10px;">ends labelled in mono · the chosen answer sits under its node in teal sans, 13/700 lowercase</div>
   </div>
 </div>
 
@@ -5552,18 +5506,42 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
         <div style="position:absolute;top:3px;left:calc(75% - 7px);width:14px;height:14px;border-radius:50%;background:var(--border);"></div>
         <div style="position:absolute;top:3px;left:calc(100% - 7px);width:14px;height:14px;border-radius:50%;background:var(--border);"></div>
       </div>
-      <div style="display:flex;justify-content:space-between;margin-top:12px;">
-        <span class="mono-label" style="letter-spacing:0.05em;">not me at all</span>
+      <div style="position:relative;display:flex;justify-content:space-between;margin:12px 10px 0;">
+        <span class="mono-label" style="letter-spacing:0.05em;">not at all me</span>
+        <span style="position:absolute;left:50%;transform:translateX(-50%);font-size:13px;font-weight:700;color:var(--primary-strong);white-space:nowrap;">me in parts</span>
         <span class="mono-label" style="letter-spacing:0.05em;">very much me</span>
       </div>
-      <div style="text-align:center;margin-top:14px;font-family:var(--font-serif);font-style:italic;font-size:22px;font-weight:600;color:var(--text);">me in parts</div>
     </div>
   </div>
-  <div class="ds-note" style="margin-top:var(--sp-5);margin-bottom:0;"><strong>Choosing is committing.</strong> A question screen carries no CTA · placing yourself on the scale advances. A 56px flow CTA appears only on screens with nothing to choose. <strong>The question is always a statement the person weighs, never a multiple choice</strong>, set at 27px weight 700, line-height 1.24, tracking −0.02em. Vertical rhythm: <span class="code">--sp-4</span> from eyebrow to headline, <span class="code">--sp-8</span> or <span class="code">--sp-10</span> from headline to the scale.</div>
+  <div class="ds-note" style="margin-top:var(--sp-5);margin-bottom:0;"><strong>Choosing is committing.</strong> A question screen carries no CTA · placing yourself on the scale advances. A 56px flow CTA appears only on screens with nothing to choose. <strong>The question is always a statement the person weighs, never a multiple choice</strong>, set at 27px weight 700, line-height 1.24, tracking −0.02em. Vertical rhythm: <span class="code">--sp-4</span> from eyebrow to headline, <span class="code">--sp-8</span> or <span class="code">--sp-10</span> from headline to the scale. <strong>The chrome row under the progress hairline carries two controls and nothing else</strong> · a back chevron top-left, and a <strong>pause control top-right</strong>, a two-bar glyph on a 44px target, which opens the gentle moment in block 3.</div>
+</div>
+
+<div class="ds-section" id="ptest-gentle">
+  <div class="ds-section-title">3 · A gentle moment · the somatic interlude</div>
+  <div class="ds-note"><strong>The pause control opens a break screen, not a menu.</strong> A gentle moment is one somatic technique on one screen, reached only from the pause control on a question screen. <strong>The progress hairline pauses and holds its position</strong> while the interlude is open; nothing advances, nothing is scored, and returning puts the person back on the same statement with their point still placed.</div>
+  <div class="ds-note">The screen is built from five parts, in this order. <strong>Eyebrow row, top-left</strong> · a 9px teal dot beside "a gentle moment" in the mono eyebrow voice, the one place in this flow a question-side screen takes the dot. <strong>Two breathing orbs, centred</strong> · one bright at 40px with a soft teal glow, one dim at 32px, 16px apart, breathing in and out of each other rather than pulsing in time. <strong>Title</strong> · sans, 26px, weight 700, naming the technique. <strong>Instruction</strong> · EB Garamond italic at 19px in teal, centred, <strong>two lines at most</strong>. <strong>Exit</strong> · a full-width 56px filled teal pill, "Back to the question", label white at weight 600. There is no skip, no timer and no second action.</div>
+  <div style="background:var(--surface);border:0.5px solid var(--border);border-radius:var(--r-lg);padding:24px;box-shadow:var(--shadow-xs);max-width:420px;">
+    <div style="display:flex;align-items:center;gap:8px;">
+      <span style="width:9px;height:9px;border-radius:50%;background:var(--primary);"></span>
+      <span class="mono-label" style="letter-spacing:0.06em;">a gentle moment</span>
+    </div>
+    <div style="display:flex;align-items:center;justify-content:center;gap:16px;margin:52px 0 28px;">
+      <span style="width:40px;height:40px;border-radius:50%;background:var(--primary);box-shadow:0 0 18px 4px var(--primary-tint);"></span>
+      <span style="width:32px;height:32px;border-radius:50%;background:color-mix(in srgb,var(--primary) 45%,transparent);"></span>
+    </div>
+    <div style="text-align:center;font-size:26px;font-weight:700;letter-spacing:-0.02em;color:var(--text);">Butterfly tap</div>
+    <div style="text-align:center;margin-top:10px;font-family:var(--font-serif);font-style:italic;font-size:19px;line-height:1.4;color:var(--primary-strong);">Cross your arms and tap, gently, side to side.</div>
+    <div style="margin-top:44px;height:56px;border-radius:var(--r-pill);background:var(--primary);display:flex;align-items:center;justify-content:center;color:#FFFFFF;font-size:16px;font-weight:600;">Back to the question</div>
+  </div>
+  <div class="ds-label" style="margin-top:10px;">dot eyebrow · breathing orbs · title · italic instruction · one 56px exit</div>
+  <div class="rules">
+    <div class="rule do"><b>Do</b>Let the interlude end on its one pill, straight back to the statement that was open.</div>
+    <div class="rule dont"><b>Don't</b>Count the interlude, time it, or offer a list of techniques to pick from. It is a breath, not a feature.</div>
+  </div>
 </div>
 
 <div class="ds-section" id="ptest-emoji">
-  <div class="ds-section-title">3 · Type emoji and the identity well</div>
+  <div class="ds-section-title">4 · Type emoji and the identity well</div>
   <div class="ds-note">Each of the seven types carries one fixed emoji · <strong>🦉 perfectionist · 🐢 avoidant · 🐿️ impulsive · 🦊 arousal · 🐥 dependent · 🦌 overwhelmed · 🦜 cultural</strong>. These are Appa-authored identity marks, not reactions: set once, never rotated, never picked by a person. Show one at 38px in a <strong>76px</strong> teal-tint circle on a type card, at 32px in a <strong>64px</strong> well on a share card, and at 17px or 13px inline beside the type's name, never alone. This is the carve-out named in section 10; no other feature has one.</div>
   <div class="ds-row" style="gap:var(--sp-5);align-items:center;">
     <div class="ds-col"><div style="width:76px;height:76px;border-radius:50%;background:var(--primary-tint);display:flex;align-items:center;justify-content:center;font-size:38px;">🦉</div><div class="ds-label">76px well · type card</div></div>
@@ -5572,13 +5550,13 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
 </div>
 
 <div class="ds-section" id="ptest-result">
-  <div class="ds-section-title">4 · A result is a ranking, not a verdict</div>
+  <div class="ds-section-title">5 · A result is a ranking, not a verdict</div>
   <div class="ds-note">The report <strong>ranks all seven types instead of naming one</strong>. Step the sizes down 32 / 29 / 26 / 24 / 22 / 20 / 19px with weight falling 700, 700, 600, 600, 500, 500, 500 at line-height 1.08 and −0.02em tracking. <strong>Rank one alone takes accent pink</strong>; ranks two and three take <span class="code">--text</span>; the rest take <span class="code">--text-muted</span>. Bars unmix in on a 130ms step. Never call rank one a type the person <em>is</em>, and never hide ranks four to seven behind a control.</div>
   <div class="ds-note" style="background:var(--surface);border-left-color:var(--text-muted);"><strong>The interpretation is withheld on purpose.</strong> The reading behind the ranking sits under a locked card that routes to a conversation with a person. That is a content decision · do not open it in design, and do not soften the lock into a preview.</div>
 </div>
 
 <div class="ds-section" id="ptest-letterhead">
-  <div class="ds-section-title">5 · The gradient is a printed rule</div>
+  <div class="ds-section-title">6 · The gradient is a printed rule</div>
   <div class="ds-note">The signature gradient appears in exactly one form: a <strong>3 to 4px full-width rule at the top of a letterhead surface</strong> · the results masthead, a letter card, the celebration card. <strong>Never use it as a fill and never place text on it.</strong> Section 1 holds the full rule, including the one other letterhead surface.</div>
   <div style="max-width:340px;border:var(--bd-subtle);border-radius:var(--r-lg);overflow:hidden;background:var(--surface);box-shadow:var(--shadow-xs);">
     <div style="height:4px;background:var(--gradient);"></div>
@@ -5590,17 +5568,17 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
 </div>
 
 <div class="ds-section" id="ptest-pacing">
-  <div class="ds-section-title">6 · Paced entrances</div>
+  <div class="ds-section-title">7 · Paced entrances</div>
   <div class="ds-note">Two screens in this flow are scripted rather than staggered. The hub enters across <strong>120 to 1240ms</strong>, and the grounding screen paces its lines at <strong>500 · 2000 · 3500 · 5100 · 6300ms</strong> before offering its CTA, each line arriving on ease-out. This is the scripted-sequence exception section 8 points at. The paper and wax in the result reveal are illustration and keep their own colours in both themes, per section 8 · that exemption covers illustration only and never a control.</div>
 </div>
 
 <div class="ds-section" id="ptest-boundaries">
-  <div class="ds-section-title">7 · Boundaries</div>
+  <div class="ds-section-title">8 · Boundaries</div>
   <div class="table-scroll"><table class="table"><thead><tr><th>Case</th><th>Rule</th></tr></thead><tbody>
-    <tr><td>Before an answer</td><td>Empty rail, no node filled, no serif line · never seed a midpoint</td></tr>
+    <tr><td>Before an answer</td><td>Empty rail, no node filled, no answer label · never seed a midpoint</td></tr>
     <tr><td>Changing an answer</td><td>Back returns to the previous statement with its point still placed</td></tr>
     <tr><td>Longest text</td><td>Statements wrap on <span class="code">text-wrap: pretty</span> · never truncate, never condense</td></tr>
-    <tr><td>130% text scale</td><td>The serif answer wraps centred under the track; the track keeps its height</td></tr>
+    <tr><td>130% text scale</td><td>The answer label wraps centred on its node; the track and the label row keep their heights</td></tr>
     <tr><td>Overflow</td><td>The seven ranks scroll with the report · the 32 to 19px ladder never shrinks</td></tr>
     <tr><td>Smallest width</td><td>At 375px the rail keeps its 10px end inset and each end label stays on one line</td></tr>
     <tr><td>Touch target</td><td>Every point takes a 44px target whatever the 14px node measures</td></tr>
@@ -5611,7 +5589,7 @@ details.feature[open] .feature-chevron { transform: rotate(-135deg); border-colo
     <tr><td>Empty result</td><td>There is none · the report always ranks all seven</td></tr>
   </tbody></table></div>
   <div class="rules">
-    <div class="rule do"><b>Do</b>Let the serif answer be the whole feedback of a choice · the voice is the confirmation.</div>
+    <div class="rule do"><b>Do</b>Let the label under the node be the whole feedback of a choice · naming the answer is the confirmation.</div>
     <div class="rule dont"><b>Don't</b>Add a Continue button, a count, or a percentage to a question screen. Each one turns a reflection into a test.</div>
   </div>
 </div>
