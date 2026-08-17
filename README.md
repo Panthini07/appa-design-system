@@ -1,74 +1,101 @@
-# Appa Design System · v2.0
+# Appa Design System · v3.0
 
-The full design system for **Appa**, a calming procrastination-productivity app.
+The design system for **Appa**, a calming procrastination-productivity app.
 Teal-led, pink accent, calm on entry, joyful on exit, never overwhelming.
 
-## 🔗 Visual link (the rendered design system to review)
+## The doc
 
-### 👉 https://panthini07.github.io/appa-design-system/appa-design-system.html
+### https://panthini07.github.io/appa-design-system/appa-design-system.html
 
-This is the live, **visual** version. Open it to see everything below in context.
-(The bare repo URL serves only the older color-only palette.)
+That is the live, visual version. Everything below is only a map of it.
+The bare repo URL serves an older colour-only palette page.
 
----
+## How it is organised
 
-## What changed from Rucha's review
+**General · sections 1 to 12.** These apply everywhere and are open by default.
 
-**Typography**
-- The three smallest text sizes were bumped (Body SM 14 → 15, Caption 12 → 13, Micro floor 11) so nothing forces a squint.
-- Tightened the lowercase rule: lowercase is only for the wordmark "appa", type-codes (p-avoidant) and hashtags. UI actions stay capitalised ("Skip").
-- "See all" and "Show more" are now the same size, differing only in colour.
+1. Colors
+2. Typography
+3. Spacing
+4. Buttons & alignment
+5. Borders & Radius
+6. Shadows & Elevation
+7. Sizing
+8. Brand & Motion
+9. Components
+10. Content & UX Writing
+11. Data Visualization
+12. CSS Tokens
 
-**Buttons & colour**
-- Outline buttons are the default; a solid fill is reserved for the one key action per view.
-- Primary CTAs trimmed to a calmer size (44px).
-- Full-strength teal is reserved for actions; ambient and high-frequency elements use lighter tints.
-- Form borders sit at a dark neutral by rest, teal only on focus.
-- Topic tags are outline-only; status tags keep a light tint fill.
-- The "sent" chat bubble was softened to light teal with dark text.
+**Features · sections 13 to 21.** These are collapsed by default. Open the one
+you are working in. Each documents only what that surface does differently from
+the general rules, plus the signatures that belong to it alone.
 
-**Shape, icons, motion**
-- Added a named circle radius for circular breathe prompts.
-- Larger icon tiers, plus a profile-avatar tier (80 / 96 / 120).
-- The radius section now leads with the element-to-radius table (easier to read than raw pixels).
-- Hover reveals use an intent delay (slow in, fast out) so an accidental swipe does not pop things up.
-- Micro-interaction demos were slowed for a calmer feel.
+13. Rules for DIY
+14. Community
+15. Badges
+16. Buddy Chat
+17. P-Type Test
+18. Insights
+19. Signup
+20. Check-in
+21. Odyssey
 
-**Illustration & tone**
-- Illustration colour split: functional art stays on-brand; celebrations open up to bright, solid colours (no dull colours).
-- Tone Do / Don't lists rewritten as clear imperatives.
+There is an expand-all control at the top if you want to read or print the
+whole thing at once. Printing opens every feature automatically.
 
----
+Browser find-in-page does not search inside a closed section, so click
+"Expand all" before using Ctrl+F.
 
-## What's new in v2.0
+## What v3 settled
 
-**New components:** modal & bottom sheet (with a dimmed scrim), toast / snackbar, selection controls (switch · checkbox · radio), progress, tabs & segmented control, nudge / tip / coach-mark, empty states, skeleton loaders, badges · list items · avatar groups, and dark-mode component previews.
+**Type.** Google Sans Flex is the one general face, for body, UI, headings and
+figures. EB Garamond is the accent voice, capped at two uses per screen, with
+italic carrying feeling. Mono survives only as an 11px micro-label. Default UI
+text is 15px, long-form reading 16px.
 
-**New sections:** Content & UX Writing (voice examples + emoji rules), Data Visualization (Insights charts), Logo & app icon, Safe areas & responsive behaviour, and Rules for DIY.
+**Buttons by purpose.** Filled teal commits a flow and appears once per screen.
+Outline acts within content. Ghost exits. Sizes are 56 / 44 / 36.
 
-**Community module (section 13):** documents only the *deltas* from the base system for the calm, pseudonymous peer-support space — no public counts, frosted-glass surfaces, near-absent pink, the witness reaction set (`+1 me too`) with a heart-+ control, channel tints, content-aware safety states ("shines → quiets"), Calm Mode, the Garden (pressed-herbarium reward + bell-jar cloche + a single sanctioned botanical-ink palette), the glass recipe, and Community voice.
+**Canvas.** White in light, black in dark. Cards separate through bevel shadows
+and hairlines rather than a tinted background.
 
-**Foundations:** the copy-paste token reference is fully synced, a new `--overlay` scrim token was added, and the real Appa logo is now used throughout.
+**Elevation.** Bevel is the system. Every shadow carries a soft white top
+highlight over a single teal-tinted drop shadow. Dark mode goes glow-based.
 
----
+**Icons.** Google Luminous Symbols, outline style, at 20 / 24 / 28 / 40.
 
-## House rules (baked in)
+**Focus.** One system app-wide: a 3px teal ring at 2px offset, on
+`:focus-visible`, with 44px minimum targets.
 
-- No em dashes (use the `·` separator).
-- No horizontal lines or dividers; no arrows on buttons.
+**Dark mode.** A `data-theme` attribute on `<html>`, starting from the system
+preference and remembering a manual override. Geometry stays frozen across
+themes apart from documented legibility exceptions.
+
+**Data colour.** One shared extended palette drawn from the brand colours, with
+teal reserved for "you".
+
+**Removed.** Bottom navigation guidance is gone from the system. Mock phone
+chrome, fake status bars and hand-built keyboards were prototype scaffolding and
+are not part of the doc.
+
+## House rules
+
+- No em dashes. Use the `·` separator.
+- No horizontal lines or dividers. No arrows on buttons.
 - White tile backgrounds, colour on the border only, never fill.
 - First-person copy.
 
----
+## Still open
 
-## Still open (picking up next)
+The Data Visualization charts still use placeholder sample data. They become
+real once we confirm what Insights actually tracks: which metrics, which time
+ranges, which chart type per metric, and whether anything is compared.
 
-- The **Data Visualization** charts use placeholder sample data. They become real once we confirm what Insights actually tracks (metrics, time ranges, chart type per metric, any comparison).
+The built features predate v3 and are being migrated to it.
 
----
+## Files
 
-## Files in this repo
-
-- `appa-design-system.html` · the full design system (the visual link above).
-- `index.html` · the older color-only palette.
+- `appa-design-system.html` · the design system, linked above.
+- `index.html` · an older colour-only palette page.
 - `logo.png` · the Appa logo.
